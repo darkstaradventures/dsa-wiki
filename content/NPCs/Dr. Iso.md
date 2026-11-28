@@ -2,7 +2,7 @@
 title: Dr. Iso
 tags: [npc]
 aliases: [Iso, Dr. Iso Vanderwall, Isotope]
-revealed_through: Episode 28
+revealed_through: Episode 201
 ---
 
 Dr. Iso is a doctor, black-market dealer, helium runner, and self-described cyberware junkhead who operated a shop called [[The Spigot]] before it was destroyed. Short-fused and blunt, with bushy brown hair in a messy ponytail and greasy overalls, she's known to [[Haleyy]] and [[Robert Ross]] from Haleyy's earlier posting on [[_Sibylen|Sibylen]].
@@ -17,5 +17,7 @@ Since joining, she's continued monitoring Haleyy's condition, delivering updated
 
 Aboard [[_Prometheon Station|Prometheon Station]] in Episode 32, Iso turned out not to reset along with the rest of the crew when the station's [[The Time Loop|time loop]] restarts, leaving her with hours of memory the others don't share each cycle. She stood watch on the ship's medbay between loops and, in the loop the crew finally reached [[Victor Saren|Saren]]'s office, stayed behind with [[Thorne]] to hold the station's dead man's switch while the others went for [[Dr. Elara Voss|Voss]].
 
+On the [[Polyphn Exosite]] job (Ep 201), Iso waited with the getaway car while [[Felix Champlin|Felix]] and [[Robert Ross|Robert]] went in. She has no ghost talk transceiver and complained about being left out of the conversation.
+
 ---
-*Appears in: Ep 25, Ep 26, Ep 27, Ep 28, Ep 32*
+*Appears in: Ep 25, Ep 26, Ep 27, Ep 28, Ep 32, Ep 201*

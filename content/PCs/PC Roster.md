@@ -2,10 +2,10 @@
 title: PC Roster
 tags: [pc]
 aliases: [Player Characters]
-revealed_through: Episode 29
+revealed_through: Episode 201
 ---
 
-The crew of [[The Scapegoat]] consists of four player characters, brought together under [[Omnitek Holdings]] and now operating independently as [[Scapegoat Solutions LLC]].
+The crew of [[The Scapegoat]] consists of five player characters. Four were brought together under [[Omnitek Holdings]] and went independent as [[Scapegoat Solutions LLC]]; the fifth, [[Mira T'Lynn]], joined at the start of Season 2 on loan from [[Novacrypt]].
 
 | Character | Player | Role |
 |-----------|--------|------|
@@ -13,6 +13,7 @@ The crew of [[The Scapegoat]] consists of four player characters, brought togeth
 | [[Robert Ross]] | Doja | Pilot / Clone |
 | [[Felix Champlin]] | Scott | Hacker / Comms |
 | [[Thorne]] | Brian | Captain / Face |
+| [[Mira T'Lynn]] | Rebecca | Psychic |
 
 ## NPC Companions
 
@@ -28,4 +29,4 @@ The crew of [[The Scapegoat]] consists of four player characters, brought togeth
 [[The Scapegoat]] is the crew's [[Omnitek Holdings|Omnitek]] merchant-class frigate.
 
 ---
-*Appears in: Ep 1, 3, 6, 18, 21, 22*
+*Appears in: Ep 1, 3, 6, 18, 21, 22, 201*

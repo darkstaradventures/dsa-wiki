@@ -2,7 +2,7 @@
 title: Thorne
 tags: [pc]
 aliases: [Thorne Draxus]
-revealed_through: Episode 29
+revealed_through: Episode 201
 ---
 
 Thorne is the captain of [[The Scapegoat]], played by Brian. Born in 2646 on [[Zephyrus Three]], he's a dignified businessman who loves music and songwriting, and serves as the crew's voice and negotiator. Once reckless, he has grown measured and protective of his crew.
@@ -31,5 +31,9 @@ Thorne carries a laser pistol and a laser rifle, and wears an Armored Undersuit.
 
 Free Patreon bonus content covers Thorne's favorite memory, his fears, a secret from his home world of Zephyrus Three, and his sense of familial responsibility.
 
+## Season 2
+
+In Episode 201, Thorne leads the crew's first [[Novacrypt]] job at the [[Polyphn Exosite]]. He lets himself be captured with [[Haleyy]] and [[Mira T'Lynn|Mira]], passes through the conditioning chamber untouched as one of the three untethered members of the crew, and carries [[Dr. Elara Voss|Voss]] in his rags. He now has a ghost talk transceiver installed as cyberware, which he uses to keep in contact with [[Felix Champlin|Felix]] and [[Robert Ross|Robert]].
+
 ---
-*Appears in: Ep 1, 2, 3, 13, 21, 29*
+*Appears in: Ep 1, 2, 3, 13, 21, 29, 201*

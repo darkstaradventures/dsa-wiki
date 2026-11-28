@@ -2,7 +2,7 @@
 title: Haleyy
 tags: [pc]
 aliases: [Haley, Haley with one Y]
-revealed_through: Episode 28
+revealed_through: Episode 201
 ---
 
 Haleyy is the crew's muscle and biopsionic aboard [[The Scapegoat]], played by Steph. Born in 2658 on Vigrid, a desert world in the Thraxis system, she loves beer and fighting, and carries a tough, direct manner shaped by a complicated past she didn't fully understand until recently. Her eyes are green, though they were originally brown before an incident on [[_Ventos|Ventos]].
@@ -27,5 +27,9 @@ Haleyy fights with a revolver, a large advanced weapon, a laser rifle, and her b
 
 Free Patreon bonus content covers Haleyy's endurance during military training, her first offworld missions for [[Omnitek Holdings|Omnitek]], and a letter home from her earliest days in service.
 
+## Season 2
+
+In Episode 201, Haleyy goes into the [[Polyphn Exosite]] as captured labor and is unaffected by the fork discharge. The foreman the crew calls [[Chet]] singles her out for her strength, and she struggles to play a mindless laborer under his orders. When an eight-foot creature from the same intake stalks up to her, her silent command to attack the lab techs fails, but the creature shakes its head and backs away.
+
 ---
-*Appears in: Ep 10, 11, 18, 19, 20, 21, 23, 24, 25, 28*
+*Appears in: Ep 10, 11, 18, 19, 20, 21, 23, 24, 25, 28, 201*

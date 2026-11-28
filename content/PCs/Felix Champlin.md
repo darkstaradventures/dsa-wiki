@@ -2,7 +2,7 @@
 title: Felix Champlin
 tags: [pc]
 aliases: [Felix]
-revealed_through: Episode 18
+revealed_through: Episode 201
 ---
 
 Felix Champlin is the hacker and communications specialist aboard [[The Scapegoat]], played by Scott. Born in 2649 on [[New Lucerne]], Felix has a prosthetic right leg (from the hip down) that causes him chronic pain, which he sometimes manages with drugs. He prefers machines to people, works from a foldout three-screen "data slab," and is driven by one overriding goal: rescuing his brother.
@@ -25,5 +25,9 @@ Felix carries a stun baton, a knife, and a Stauser pistol, and wears Secure Clot
 
 Free Patreon bonus content exploring Felix's early life covers his childhood discovery of a gift for hardware at a coastal electronics dump, and a teenage repair of his neighborhood's water reclaimer that shaped his belief that systems fail because people stop asking the right questions.
 
+## Season 2
+
+In Episode 201, Felix runs the staff-side entry at the [[Polyphn Exosite]]. He now has a drone control link installed at the base of his skull and scouts with a drone he calls Spectre. He hacks the back door keypad with line shunts, taps the site's ten cameras from the door camera, loops fifteen seconds of footage to whoever is watching, and switches off the checkpoint turret for [[Robert Ross|Robert]].
+
 ---
-*Appears in: Ep 1, 9, 10, 11, 15, 18*
+*Appears in: Ep 1, 9, 10, 11, 15, 18, 201*

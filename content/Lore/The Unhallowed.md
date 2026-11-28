@@ -2,7 +2,7 @@
 title: The Unhallowed
 tags: [lore]
 aliases: [Unhallowed]
-revealed_through: Episode 33
+revealed_through: Episode 201
 ---
 
 The Unhallowed are people who have been converted by the [[Void Cultists]] and left without free will. The Ep 24 recap describes them as "humans stripped of their free will." They appear in the same stretch of episodes as the [[The Fork|Fork]], which was used to convert them at the [[_Sibylen|Sibylen]] auction.
@@ -17,5 +17,7 @@ The Unhallowed are people who have been converted by the [[Void Cultists]] and l
 
 **Prometheon.** On [[Prometheon Station]], station workers in company and work uniforms, with a white pallor and blue-tinged eyes, walked toward the crew in groups, and Haleyy identified them as Unhallowed (Ep 31). They moved slowly and then ran, clawing and gibbering. Haleyy's shouted command made only two of them stumble (Ep 31), and holding a shard of a fork let her stop one more (Ep 32). [[Sabien]] said the [[The Listeners|Listeners]] had controlled them through "concentration and power of will," but that "they no longer listen to us. They listen to the gyroscope" (Ep 33). Haleyy's order to run away failed, and the horde stopped and dispersed when [[The Concordant]] spoke over the comms (Ep 33).
 
+**Polyphn.** [[Virodyne Labs|Virodyne]] makes Unhallowed deliberately at the [[Polyphn Exosite]]. People taken off the streets are herded around a fork in a concrete chamber, and after a countdown the discharge leaves them slack and silent (Ep 201). They follow spoken orders from the foreman, [[Chet]], and are put to work clearing rubble. [[Thorne]], [[Haleyy]], and [[Mira T'Lynn|Mira]], all untethered, came through unaffected, as did a captive named [[Dex]]. One member of the same intake was an eight-foot creature with black skin and acid spit, which the foreman reported as a "special." Haleyy tried a silent command to make it attack the lab techs; it shook its head and backed away from her without attacking anyone.
+
 ---
-*Appears in: Ep 10, Ep 11, Ep 21, Ep 22, Ep 23, Ep 24, Ep 28, Ep 30, Ep 31, Ep 32, Ep 33*
+*Appears in: Ep 10, Ep 11, Ep 21, Ep 22, Ep 23, Ep 24, Ep 28, Ep 30, Ep 31, Ep 32, Ep 33, Ep 201*

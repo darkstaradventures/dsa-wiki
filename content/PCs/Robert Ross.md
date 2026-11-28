@@ -2,7 +2,7 @@
 title: Robert Ross
 tags: [pc]
 aliases: [RR7, Robert]
-revealed_through: Episode 19
+revealed_through: Episode 201
 ---
 
 Robert Ross is the pilot aboard [[The Scapegoat]], played by Doja. He has an afro, loves chaos, and often creates more problems through his "helping" than he solves. Even he was surprised when he chose to stay with the crew instead of running, coming to see them as family.
@@ -23,5 +23,9 @@ Robert fights with a combat rifle and a laser pistol, keeps a brass-knuckle knif
 
 Free Patreon bonus content covers Robert's beliefs, a small kindness Haley once showed him, and moments of him acting against his own instincts.
 
+## Season 2
+
+In Episode 201, Robert goes into the [[Polyphn Exosite]] with [[Felix Champlin|Felix]] in workman's coveralls, a mag rifle hidden down his pants. He spray-paints the door camera, then walks up to the checkpoint guard, [[Charlie]], as a turret repairman under the name Flaubert Floss, dislocates his shoulder, and ties him to a chair. He leaves Charlie alive. Like Thorne, he now has an implanted ghost talk transceiver.
+
 ---
-*Appears in: Ep 18, 19*
+*Appears in: Ep 18, 19, 201*

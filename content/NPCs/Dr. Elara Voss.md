@@ -2,7 +2,7 @@
 title: Dr. Elara Voss
 tags: [npc]
 aliases: [Voss, Dr Voss, Elara]
-revealed_through: Episode 28
+revealed_through: Episode 201
 ---
 
 Dr. Elara Voss is the sector's only known [[Virtual Intelligence]]: an actual human consciousness, copied into a small steel orb of alien manufacture after an experiment killed her and her research team.
@@ -25,5 +25,7 @@ The crew finally made contact with her in Episode 32, trapped along with her in 
 
 On the station's final loop (Ep 33), Felix completed the transfer for good, swapping her orb for a second one the crew had been carrying, and freed her from the rig entirely. For the first time since her death at Mistretta 4, Voss spoke to the crew in person rather than through a terminal or a ship's comm: "Felix, you came for me." She returned to the crew as the loop ended and Season 1 closed out, with Thorne noting in his closing log that she'd been quieter since.
 
+Two months later (Ep 201), Voss went with the crew to the [[Polyphn Exosite]], carried inside [[Thorne]]'s rags. When [[Mira T'Lynn|Mira]] called her orb a device, Voss corrected her: she is a conscious being whose mind was transferred into an alien artifact, a virtual intelligence and not an artificial one. Mira teleported her up to a socket on the alien machine and seated her, and the orb lit with a dull blue pulse as she began downloading. Moments later she reported that she had no control over the flow, that the information was crashing into her, and that someone needed to unplug her. The episode ends with her light growing brighter.
+
 ---
-*Appears in: Ep 1, 3-8, 21, 22, 28, 31, 32, 33*
+*Appears in: Ep 1, 3-8, 21, 22, 28, 31, 32, 33, 201*
